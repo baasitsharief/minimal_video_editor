@@ -1,0 +1,19 @@
+# Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.vscode/
+.idea/
+
+# ffmpeg outputs (optional, maybe they will test and create these)
+*_trimmed.*
